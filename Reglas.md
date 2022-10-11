@@ -1,5 +1,7 @@
 # Reglas de trabajo
 
+<img width="1490" alt="Screen Shot 2022-10-10 at 8 55 45 PM" src="https://user-images.githubusercontent.com/98921573/194980034-491ad60b-d740-4879-9bd3-738382d91c58.png">
+
 1. Construye confianza.
 
    Trabajar en equipo se basa en la confianza que se tiene por los demas in tegrantes, entonces nos comprometemos a confiar plenamente en el trabajo de los demas 
