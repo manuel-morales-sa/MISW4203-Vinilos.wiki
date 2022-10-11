@@ -1,7 +1,7 @@
 # Reglas de trabajo
 
 1. Construye confianza.
-   
+
    Trabajar en equipo se basa en la confianza que se tiene por los demas in tegrantes, entonces nos comprometemos a confiar plenamente en el trabajo de los demas 
 2. Establece objetivos comunes.
    
