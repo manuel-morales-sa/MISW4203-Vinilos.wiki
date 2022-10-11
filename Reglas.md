@@ -2,7 +2,7 @@
 
 # Aprobación
 
-| Nombre                        | Aprueba Si/No  |
+| Nombre                        | Aprueba Si / No  |
 |-------------------------------|-----------------------------|
 | Manuel Fernando Morales       | SI |
 | José Alexander Palacio Muñoz  |  |
