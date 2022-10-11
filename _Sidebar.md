@@ -2,6 +2,7 @@
 1. [Inicio](Home)
 2. [Franja de reuniones](Reuniones)
 3. [Reglas de trabajo](Reglas)
+4. [Diseño de UI](Diseño)
 
 #### Sprint 1 (inception)
 1. [Sprint 1 (inception)](Sprint-1-(inception))
