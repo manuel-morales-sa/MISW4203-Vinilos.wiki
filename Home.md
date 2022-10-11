@@ -1,4 +1,4 @@
-# Proyecto MISW4201-202214-Grupo028
+# Proyecto MISW4203-Vinilos
 ## Integrantes
 | Nombre                        | Correo                      | Usuario GitHub          |
 |-------------------------------|-----------------------------|-----------------------------|
