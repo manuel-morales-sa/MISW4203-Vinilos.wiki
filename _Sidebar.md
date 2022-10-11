@@ -5,9 +5,10 @@
 
 
 #### Sprint 1 (inception)
-1. [Sprint 1 (inception)](Sprint-1-(inception))
-2. [Retrospectiva Sprint 1](Retrospectiva)
+1. [Backlog](Backlog)
+2. [Planeación](Planeacion)
 3. [Diseño de UX / UI](Diseño)
+4. [Retrospectiva Sprint 1](Retrospectiva)
 
 #### Sprint 2 
 1. [Sprint 2](Sprint-2)
