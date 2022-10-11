@@ -4,20 +4,20 @@
 3. [Reglas de trabajo](Reglas)
 
 
-#### Sprint 1 (inception)
+#### (inception)
 1. [Backlog](Backlog)
 2. [Planeación](Planeacion)
 3. [Diseño de UX / UI](Diseño)
 4. [Retrospectiva Sprint 1](Retrospectiva)
 
-#### Sprint 2 
-1. [Sprint 2](Sprint-2)
+#### Sprint 1 
+1. [Sprint 1](Sprint-2)
 2. [Retrospectiva Sprint 2](Retrospectiva)
 
-#### Sprint 3 
-1. [Sprint 3](Sprint-3)
+#### Sprint 2 
+1. [Sprint 2](Sprint-3)
 2. [Retrospectiva Sprint 3](Retrospectiva)
 
-#### Sprint 4 
-1. [Sprint 4](Sprint-4)
+#### Sprint 3 
+1. [Sprint 3](Sprint-4)
 2. [Retrospectiva Sprint 4](Retrospectiva)
