@@ -4,7 +4,7 @@
 3. [Reglas de trabajo](Reglas)
 
 
-#### (inception)
+#### Inception
 1. [Backlog](Backlog)
 2. [Planeación](Planeacion)
 3. [Diseño de UX / UI](Diseño)
