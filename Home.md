@@ -8,7 +8,7 @@
 | Oscar Andrés Alba Barragán    | o.alba@uniandes.edu.co      | AAlbaB |
 
 
-##Franja de reuniones
+## Franja de reuniones
 
 Se determina la franja de reuniones para todos los lunes a las 7:00 pm, la asistencia a estas reuniones es obligatoria para todos los integrantes del equipo.
  
