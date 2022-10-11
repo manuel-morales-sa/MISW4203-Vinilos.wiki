@@ -1,4 +1,7 @@
 # Proyecto MISW4203-Vinilos
+
+<img width="1504" alt="Screen Shot 2022-10-10 at 8 59 52 PM" src="https://user-images.githubusercontent.com/98921573/194980264-e9714948-e5a5-43f0-8a77-8bd6dee5df64.png">
+
 ## Integrantes
 | Nombre                        | Correo                      | Usuario GitHub          |
 |-------------------------------|-----------------------------|-----------------------------|
