@@ -2,6 +2,7 @@
 1. [Inicio](Home)
 2. [Franja de reuniones](Reuniones)
 3. [Reglas de trabajo](Reglas)
+4. [Contrato de trabajo](Contrato)
 
 
 #### Inception
