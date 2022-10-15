@@ -10,6 +10,7 @@
 2. [Planeación](Planeacion)
 3. [Diseño de UX / UI](Diseño)
 4. [Retrospectiva Sprint 1](Retrospectiva)
+5. [Video Reunión](Reunion-1)
 
 #### Sprint 1 
 1. [Sprint 1](Sprint-2)
