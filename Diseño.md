@@ -1,6 +1,8 @@
 # Diseño
 
-[Link diseño interactivo](https://marvelapp.com/prototype/99dbgfa/screen/89143362)
+## [Link diseño interactivo](https://marvelapp.com/prototype/99dbgfa/screen/89143362)
+
+## [Diseño navegable](https://marvelapp.com/prototype/99dbgfa)
 
 ![image_processing20210326-14593-bcbug9](https://user-images.githubusercontent.com/98921573/196038295-5160eb2c-24ca-4b6d-9a63-86a43e43ebf7.jpg)
 
