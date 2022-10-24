@@ -4,7 +4,7 @@
 
 ## [Link Mapa de flujo de interfaces](https://userflows.marvelapp.com/99dbgfa?utm_campaign=prototype-player&utm_source=other&utm_medium=web-app&utm_term=player&utm_content=userflows)
 
-![image_processing20210326-14593-bcbug9](https://user-images.githubusercontent.com/98921573/196038295-5160eb2c-24ca-4b6d-9a63-86a43e43ebf7.jpg)
+![HU009-AddComent](https://user-images.githubusercontent.com/98656871/197425695-519c1aff-1f16-4c4a-ba2c-2f42ae4eebd0.png)
 
 ## Flujo de interfaces
 ![Vinilos](https://user-images.githubusercontent.com/98656871/196047616-dbca4ea5-1cbc-4d0c-ad2d-9522d5db3501.png)
