@@ -1,6 +1,6 @@
 # Proyecto MISW4203-Vinilos
 
-## Integrantes
+## Integrantes - Grupo 1
 | Nombre                        | Correo                      | Usuario GitHub          |
 |-------------------------------|-----------------------------|-----------------------------|
 | Manuel Fernando Morales       | mf.moraless1@uniandes.edu.co | manuel-morales-sa |
