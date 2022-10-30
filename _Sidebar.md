@@ -14,6 +14,8 @@
 
 #### Sprint 1 
 1. [Sprint 1](Sprint-2)
+2. [Planeación](Planeacion)
+3. [Video Reunión](Reunion-2)
 2. [Retrospectiva Sprint 2](Retrospectiva)
 
 #### Sprint 2 
