@@ -15,6 +15,7 @@
 #### Sprint 1 
 1. [Planeación](Planeacion)
 2. [Video Reunión](Reunion-2)
+3. [Entregables_Sprint1](Entregables_Sprint1)
 3. [Retrospectiva Sprint 2](Retrospectiva)
 
 #### Sprint 2 
