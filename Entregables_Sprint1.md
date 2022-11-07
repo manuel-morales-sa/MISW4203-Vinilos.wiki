@@ -7,6 +7,7 @@
 
 
 ## Resultados pruebas
+# [Link video pruebas manuales](https://uniandes.sharepoint.com/:v:/s/EquipodeestudioMISO/ERDsG_XwCupGubG-slDpnaQBIqas-_kCefZbTv86_d28aQ?e=jRNK14)
 
 
 ## APK
