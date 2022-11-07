@@ -12,7 +12,7 @@
 4. [Video Reunión](Reunion-1)
 
 #### Sprint 1 
-1. [Planeación](Planeacion)
+1. [Planeación - Tablero](Planeacion)
 2. [Video Reunión](Reunion-2)
 3. [Entregables_Sprint1](Entregables_Sprint1)
 4. [Retrospectiva Inception](Retrospectiva)
