@@ -10,5 +10,5 @@
 
 
 ## APK
-
+[Link descarga APK](https://uniandes.sharepoint.com/:u:/s/EquipodeestudioMISO/EbpcwfEuAzNEjqpBpYlTfMYBBx9om1CwEPFh5AwZ8T-gLQ?e=NuYkc2)
 
