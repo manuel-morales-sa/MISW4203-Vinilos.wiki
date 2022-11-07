@@ -8,7 +8,7 @@
 
 ## Resultados pruebas
 
-[Documento de pruebas](https://uniandes.sharepoint.com/:b:/s/EquipodeestudioMISO/EffDxhTpCIRNhztXCoPdHGoBcD2BW2w6fmjjumGopmmvPg?e=GkD6ou)
+[Documento resultado de pruebas](https://uniandes.sharepoint.com/:b:/s/EquipodeestudioMISO/EffDxhTpCIRNhztXCoPdHGoBcD2BW2w6fmjjumGopmmvPg?e=GkD6ou)
 
 [Link video pruebas manuales](https://uniandes.sharepoint.com/:v:/s/EquipodeestudioMISO/ERDsG_XwCupGubG-slDpnaQBIqas-_kCefZbTv86_d28aQ?e=jRNK14)
 
