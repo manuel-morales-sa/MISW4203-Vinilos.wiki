@@ -19,7 +19,7 @@
 
 
 #### Sprint 2 
-1. [Sprint 2](Sprint-3)
+1. [Planeación - Tablero](Planeacion)
 2. [Retrospectiva Sprint 1](Retrospectiva_Sprint_1)
 
 #### Sprint 3 
