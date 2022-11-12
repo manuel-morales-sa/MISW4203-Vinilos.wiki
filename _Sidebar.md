@@ -20,7 +20,7 @@
 
 #### Sprint 2 
 1. [Sprint 2](Sprint-3)
-2. [Retrospectiva Sprint 2](Retrospectiva)
+2. [Retrospectiva Sprint 1](Retrospectiva)
 
 #### Sprint 3 
 1. [Sprint 3](Sprint-4)
