@@ -8,6 +8,7 @@
 
 
 ## Flujo de interfaces
-![flowmap (2)](https://user-images.githubusercontent.com/98656871/197425731-ed6fd7a7-0480-4daf-a015-dba3192dcd20.png)
+
+![flowmap (3)](https://user-images.githubusercontent.com/98656871/201551410-782cd686-171b-4efd-a65b-d92d7a6e18cf.png)
 
 
