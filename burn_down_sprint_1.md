@@ -1,4 +1,5 @@
 ## Grafica de velocidad sprint 1
 
-<img width="1504" alt="Screen Shot 2022-11-12 at 1 02 46 PM" src="https://user-images.githubusercontent.com/98921573/201488299-fbd248dd-b999-49f4-bf43-3d30c769f5c9.png">
+![image](https://user-images.githubusercontent.com/98669202/201543780-cdf539c1-a3c4-4198-893e-8a3792fcbc41.png)
+
 
