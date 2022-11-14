@@ -25,11 +25,11 @@
 ***
 ## Prueba 3:
 ### Características Celular: 
-* 
-* Android 
-* Procesador 
-* RAM 
-* Disco duro 
+* Huawei Mate 20 Lite
+* Android 9.0 Pie
+* Procesador Kirin 710 Mali G51-MP4
+* RAM 4 GB
+* Disco duro 64 GB
 * Resultados de las pruebas: **Funciona correctamente**
 
 [Video Prueba 3]()
