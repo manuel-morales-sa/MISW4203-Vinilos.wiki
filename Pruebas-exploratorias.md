@@ -20,7 +20,7 @@
 * Disco duro 32 GB
 * Resultados de las pruebas: **Funciona correctamente**
 
-[Video Prueba ](https://uniandes.sharepoint.com/:v:/s/EquipodeestudioMISO/ERnSb_BqkwdAgU-SdKMqR2wBQT2Va__ni4_MwHdQ_HGJVw?e=XxmTcm)
+[Video Prueba ](https://uniandes.sharepoint.com/:v:/s/EquipodeestudioMISO/ERnSb_BqkwdAgU-SdKMqR2wBQT2Va__ni4_MwHdQ_HGJVw?e=AcakKy)
 
 ***
 ## Prueba 3:
