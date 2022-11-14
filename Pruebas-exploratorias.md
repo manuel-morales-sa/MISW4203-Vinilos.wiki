@@ -32,4 +32,4 @@
 * Disco duro 64 GB
 * Resultados de las pruebas: **Funciona correctamente**
 
-[Video Prueba 3]()
+[Video Prueba 3](https://uniandes.sharepoint.com/:v:/s/EquipodeestudioMISO/EWZw5PVcqN9Gu45nBqZ_vmEBUnLadcrlX6Uq2YYbD3rL7g?e=tDLKZZ)
