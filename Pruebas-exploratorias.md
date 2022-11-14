@@ -13,14 +13,14 @@
 ***
 ## Prueba 2:
 ### Características Celular: 
-* 
-* Android 
-* Procesador 
-* RAM 
-* Disco duro 
+* Huawei P20 Lite
+* Android 8.0 Oreo
+* Procesador Octa-Core  (4 Core 2.36 GHz + 4 Core 1.7 GHz)
+* RAM 4 GBH
+* Disco duro 32 GB
 * Resultados de las pruebas: **Funciona correctamente**
 
-[Video Prueba ]()
+[Video Prueba ](https://uniandes.sharepoint.com/:v:/s/EquipodeestudioMISO/ERnSb_BqkwdAgU-SdKMqR2wBQT2Va__ni4_MwHdQ_HGJVw?e=XxmTcm)
 
 ***
 ## Prueba 3:
