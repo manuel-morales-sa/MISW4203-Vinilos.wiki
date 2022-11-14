@@ -23,6 +23,7 @@
 2. [Retrospectiva Sprint 1](Retrospectiva_Sprint_1)
 3. [Burn Down Chart](burn_down_sprint_1)
 4. [Estrategia de pruebas](Estrategia_pruebas_sprint_2)
+5. [Pruebas exploratorias](Pruebas_exploratorias)
 5. [Diseño de arquitectura](arquitectura)
 6. [APK de la aplicacion](apk_sprint_2)
 7. [Video Reuniones](Reunion-3)
