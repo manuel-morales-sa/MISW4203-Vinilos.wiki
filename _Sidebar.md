@@ -28,6 +28,7 @@
 7. [APK de la aplicacion](apk_sprint_2)
 8. [Video Reuniones](Reunion-3)
 9. [Perfilamiento de la app](perfilamiento_app)
+10. [Micro optimizaciones](micro-optimizaciones)
 
 #### Sprint 3 
 1. [Sprint 3](Sprint-4)
