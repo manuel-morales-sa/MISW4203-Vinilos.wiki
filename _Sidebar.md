@@ -29,6 +29,8 @@
 8. [Video Reuniones](Reunion-3)
 9. [Perfilamiento de la app](perfilamiento_app)
 10. [Micro optimizaciones](micro-optimizaciones)
+11. [Consumo de memoria](consumo_memoria)
+12. [Corutinas aplicadas](corutinas)
 
 #### Sprint 3 
 1. [Sprint 3](Sprint-4)
