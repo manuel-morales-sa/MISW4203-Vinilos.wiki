@@ -21,7 +21,7 @@
 #### Sprint 2 
 1. [Planeación - Tablero](Planeacion_2)
 2. [Retrospectiva Sprint 1](Retrospectiva_Sprint_1)
-3. [Burn Down Chart](burn_down_sprint_1)
+3. [Burn Down Chart - Gráfica de velocidad](burn_down_sprint_1)
 4. [Estrategia de pruebas](Estrategia_pruebas_sprint_2)
 5. [Pruebas exploratorias](Pruebas-exploratorias)
 6. [Diseño de arquitectura](arquitectura)
