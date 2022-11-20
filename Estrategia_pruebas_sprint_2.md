@@ -9,5 +9,6 @@ A continuación se presentan los links a los issues resueltos del Sprint 1:
 * BUG02 - HU02 - Texto de descripción cortado: [Link al issue](https://github.com/manuel-morales-sa/MISW4203-Vinilos/issues/57)
 * BUG03 - HU02 - Texto de la fecha cortado: [Link al issue](https://github.com/manuel-morales-sa/MISW4203-Vinilos/issues/60)
 
+Estos issues también son mencionados en el documento de la estrategia de pruebas.
 
 ![Sistema-de-prueba-de-vida-Xplor](https://user-images.githubusercontent.com/98921573/201488364-18e98e4c-4d48-46d1-b0aa-dfcbea71fc49.jpeg)
