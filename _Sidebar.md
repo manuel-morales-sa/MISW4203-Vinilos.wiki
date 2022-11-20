@@ -21,7 +21,7 @@
 #### Sprint 2 
 1. [Planeación - Tablero](Planeacion_2)
 2. [Retrospectiva Sprint 1](Retrospectiva_Sprint_1)
-3. Reflexión de la estimación iteración 1
+3. [Reflexión de la estimación iteración 1 ](reflexion-estimacion1)
 4. [Burn Down Chart - Gráfica de velocidad](burn_down_sprint_1)
 5. [Estrategia de pruebas](Estrategia_pruebas_sprint_2)
 6. [Pruebas exploratorias](Pruebas-exploratorias)
