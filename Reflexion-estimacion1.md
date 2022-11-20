@@ -1,8 +1,8 @@
 A continuación, se presentan las principales reflexiones del equipo a partir del sprint 1 como complemento a la retrospectiva presentada en uno de los anteriores apartados.
 
 ## Planeación y ejecución
-Después de finalizar el sprint pudimos evidenciar que la ejecución de las tareas tomó, en varias de ellas, más tiempo del estimado. Consideramos que esto se debe a que nos encontramos en etapa de entendimiento y aprendizaje por lo cual nos toma mucho más tiempo implementar las funcionalidades necesarias para para la ejecución correcta de la aplicación encontrarnos con stoppers que ralentizan la ejecución del trabajo.
-Para superar este aspecto hemos implementado la programación por pares, de tal manera que podamos colaborar con el desarrollo de las tareas de los demás compañeros, permitiéndonos aprender sí entender de una manera más eficiente lo que necesitamos implementar.
+Logramos planear y ejecutar correctamente todas las funcionalidades y elementos requeridos para la entrega, sin embargo, después de finalizar el sprint pudimos evidenciar que la ejecución de las tareas tomó, en varias de ellas, más tiempo del estimado. Consideramos que esto se debe a que nos encontramos en etapa de entendimiento y aprendizaje por lo cual nos toma mucho más tiempo implementar las funcionalidades necesarias para para la ejecución correcta de la aplicación encontrarnos con stoppers que ralentizan la ejecución del trabajo.
+Para superar este aspecto hemos implementado la programación por pares, de tal manera que podamos colaborar con el desarrollo de las tareas de los demás compañeros, permitiéndonos aprender sí entender de una manera más eficiente lo que necesitamos implementar. Además otorgaremos un poco más de tiempo a algunas tareas en las cuales lo consideramos necesario.
 
 ![image](https://user-images.githubusercontent.com/98669202/202910202-4e064188-cd01-4069-8308-6d7929a104e1.png)
 
