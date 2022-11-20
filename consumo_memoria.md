@@ -1,4 +1,4 @@
-Consumo de memoria y manejo de ANR's y "Out Of Memory errors"
+Consumo de memoria, manejo de ANR's y "Out Of Memory errors"
 
 [Link Manejo de memoria y ANR's](https://github.com/manuel-morales-sa/MISW4203-Vinilos/files/10048944/Consumo.de.memoria.-.Manejo.ANR.s.pdf)
 
