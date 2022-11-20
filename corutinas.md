@@ -1,4 +1,4 @@
-## Corrutineas
+## Corrutinas
 
 [Link Corrutinas Kotlin.pdf](https://github.com/manuel-morales-sa/MISW4203-Vinilos/files/10048956/Corrutinas.Kotlin.pdf)
 
