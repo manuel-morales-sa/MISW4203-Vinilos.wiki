@@ -21,16 +21,17 @@
 #### Sprint 2 
 1. [Planeación - Tablero](Planeacion_2)
 2. [Retrospectiva Sprint 1](Retrospectiva_Sprint_1)
-3. [Burn Down Chart - Gráfica de velocidad](burn_down_sprint_1)
-4. [Estrategia de pruebas](Estrategia_pruebas_sprint_2)
-5. [Pruebas exploratorias](Pruebas-exploratorias)
-6. [Diseño de arquitectura](arquitectura)
-7. [APK de la aplicacion](apk_sprint_2)
-8. [Video Reuniones](Reunion-3)
-9. [Perfilamiento de la app](perfilamiento_app)
-10. [Micro optimizaciones](micro-optimizaciones)
-11. [Consumo de memoria - Manejo ANRs](consumo_memoria)
-12. [Corutinas aplicadas](corutinas)
+3. Reflexión de la estimación iteración 1
+4. [Burn Down Chart - Gráfica de velocidad](burn_down_sprint_1)
+5. [Estrategia de pruebas](Estrategia_pruebas_sprint_2)
+6. [Pruebas exploratorias](Pruebas-exploratorias)
+7. [Diseño de arquitectura](arquitectura)
+8. [APK de la aplicacion](apk_sprint_2)
+9. [Video Reuniones](Reunion-3)
+10. [Perfilamiento de la app](perfilamiento_app)
+11. [Micro optimizaciones](micro-optimizaciones)
+12. [Consumo de memoria - Manejo ANRs](consumo_memoria)
+13. [Corutinas aplicadas](corutinas)
 
 #### Sprint 3 
 1. [Sprint 3](Sprint-4)
