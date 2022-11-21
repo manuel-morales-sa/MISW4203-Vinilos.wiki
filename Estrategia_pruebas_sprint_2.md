@@ -1,6 +1,8 @@
 ## Estrategia de pruebas
 
-### **Documento:** [EstrategiaPruebas.docx](https://github.com/manuel-morales-sa/MISW4203-Vinilos/files/9998633/EstrategiaPruebas.docx)
+### **Link de descarga Documento:** ()
+[EstrategiaPruebas.pdf](https://github.com/manuel-morales-sa/MISW4203-Vinilos/files/10052093/EstrategiaPruebas.pdf)
+
 
 En el anterior enlace pueden descargar el documento para la estrategia de pruebas del Sprint 2.
 
