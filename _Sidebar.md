@@ -34,6 +34,6 @@
 13. [Corutinas aplicadas](corutinas)
 
 #### Sprint 3 
-1. [Burndown Chart Sprint 2](Burndown Chart Sprint 2)
+1. [Burndown Chart - Sprint 2](Burndown Chart Sprint 2)
 2. [Sprint 3](Sprint-4)
 3. [Retrospectiva Sprint 3](Retrospectiva)
