@@ -35,5 +35,6 @@
 
 #### Sprint 3 
 1. [Burndown Chart - Sprint 2](Burndown_Chart_Sprint_2)
+2. [Reflexión de la estimación iteración 2 ](reflexion-estimacion2)
 2. [Sprint 3](Sprint-4)
 3. [Retrospectiva Sprint 3](Retrospectiva)
