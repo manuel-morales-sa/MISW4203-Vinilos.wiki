@@ -22,7 +22,7 @@
 1. [Planeación - Tablero](Planeacion_2)
 2. [Retrospectiva Sprint 1](Retrospectiva_Sprint_1)
 3. [Reflexión de la estimación iteración 1 ](reflexion-estimacion1)
-4. [Burn Down Chart - Gráfica de velocidad](burn_down_sprint_1)
+4. [Burn Down Chart - Gráfica de velocidad Sprint 1](burn_down_sprint_1)
 5. [Estrategia de pruebas](Estrategia_pruebas_sprint_2)
 6. [Pruebas exploratorias](Pruebas-exploratorias)
 7. [Diseño de arquitectura](arquitectura)
@@ -34,5 +34,6 @@
 13. [Corutinas aplicadas](corutinas)
 
 #### Sprint 3 
-1. [Sprint 3](Sprint-4)
-2. [Retrospectiva Sprint 3](Retrospectiva)
+1. [Burndown Chart Sprint 2](Burndown Chart Sprint 2)
+2. [Sprint 3](Sprint-4)
+3. [Retrospectiva Sprint 3](Retrospectiva)
