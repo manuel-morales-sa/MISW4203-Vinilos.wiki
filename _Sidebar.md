@@ -39,8 +39,11 @@
 3. [Retrospectiva Sprint 3](Retrospectiva)
 4. [Diseño de arquitectura](arquitectura_sprint3)
 5. [Estrategia de pruebas](Estrategia_pruebas_sprint_3)
+
     4.1. [Perfilamiento de la app](perfilamiento_app_sprint_3)
+
     4.2. [Pruebas de reconocimiento - Monkey](Pruebas_Monkey)
+
     4.3. [Pruebas de reconocimiento - Firebase](Pruebas_Firebase)
 
 
