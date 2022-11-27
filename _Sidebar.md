@@ -36,5 +36,12 @@
 #### Sprint 3 
 1. [Burndown Chart - Sprint 2](Burndown_Chart_Sprint_2)
 2. [Reflexión de la estimación iteración 2 ](reflexion-estimacion2)
-2. [Sprint 3](Sprint-4)
 3. [Retrospectiva Sprint 3](Retrospectiva)
+4. [Diseño de arquitectura](arquitectura_sprint3)
+5. [Estrategia de pruebas](Estrategia_pruebas_sprint_3)
+    4.1. [Perfilamiento de la app](perfilamiento_app_sprint_3)
+    4.2. [Pruebas de reconocimiento - Monkey](Pruebas_Monkey)
+    4.3. [Pruebas de reconocimiento - Firebase](Pruebas_Firebase)
+
+
+x. [Sprint 3](Sprint-4)
