@@ -45,3 +45,4 @@
 6. [Video Reuniones](Reunion-sprint-3)
 7. [APK de la aplicacion](apk_sprint_3)
 8. [Micro optimizaciones](micro-optimizaciones-3)
+9. [Consumo de memoria - Manejo ANRs](consumo-memoria-3)
