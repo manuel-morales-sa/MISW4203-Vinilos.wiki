@@ -1,5 +1,5 @@
 # Micro optimizaciones
 
-### **Link de descarga Documento:** [MicroOptimizaciones.docx.pdf](https://github.com/manuel-morales-sa/MISW4203-Vinilos/files/10108172/MicroOptimizaciones.docx.pdf)
+### **Link de descarga Documento:** [MicroOptimizaciones.pdf](https://github.com/manuel-morales-sa/MISW4203-Vinilos/files/10108188/MicroOptimizaciones.pdf)
 
-![image](https://user-images.githubusercontent.com/98669202/202941341-8391f263-2c2c-44dd-a774-3e6d4a9800c3.png)
+![11-formas-de-acelerar-los-telefonos-Android-lentos-no-se-apresure-a-cambiar-los-telefonos-nuevos](https://user-images.githubusercontent.com/98921573/204398697-e9f6185a-2734-4f31-bcc3-69fcbab79dfc.png)
