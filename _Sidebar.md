@@ -43,3 +43,4 @@
     5.2. [Pruebas de reconocimiento - Monkey](Pruebas_Monkey)\
     5.3. [Pruebas de reconocimiento - Firebase](Pruebas_Firebase)
 6. [Video Reuniones](Reunion-sprint-3)
+7. [APK de la aplicacion](apk_sprint_3)
