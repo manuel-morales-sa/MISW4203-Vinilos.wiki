@@ -42,4 +42,4 @@
     5.1. [Perfilamiento de la app](perfilamiento_app_sprint_3)\
     5.2. [Pruebas de reconocimiento - Monkey](Pruebas_Monkey)\
     5.3. [Pruebas de reconocimiento - Firebase](Pruebas_Firebase)\
-x. [Sprint 3](Sprint-4)
+6. [Video Reuniones](Reunion-4)
