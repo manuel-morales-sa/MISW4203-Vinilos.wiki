@@ -46,3 +46,4 @@
 7. [APK de la aplicacion](apk_sprint_3)
 8. [Micro optimizaciones](micro-optimizaciones-3)
 9. [Consumo de memoria - Manejo ANRs](consumo-memoria-3)
+10. [Perfilamiento de la app](perfilamiento-app-3)
