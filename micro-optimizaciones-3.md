@@ -1,4 +1,4 @@
-# Micro optimizaciones
+# Micro optimizaciones y análisis de desempeño
 
 ### **Link de descarga Documento:** [MicroOptimizaciones.pdf](https://github.com/manuel-morales-sa/MISW4203-Vinilos/files/10108188/MicroOptimizaciones.pdf)
 
