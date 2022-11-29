@@ -34,17 +34,18 @@
 13. [Corutinas aplicadas](corutinas)
 
 #### Sprint 3 
-1. [Burndown Chart - Sprint 2](Burndown_Chart_Sprint_2)
-2. [Reflexión de la estimación iteración 2 ](reflexion-estimacion2)
-3. [Retrospectiva Sprint 2](Retrospectiva-sprint-2)
-4. [Diseño de arquitectura](arquitectura_sprint3)
-5. [Estrategia de pruebas](Estrategia_pruebas_sprint_3)\
-    5.1. [Perfilamiento de la app](perfilamiento_app_sprint_3)\
-    5.2. [Pruebas de reconocimiento - Monkey](Pruebas_Monkey)\
-    5.3. [Pruebas de reconocimiento - Firebase](Pruebas_Firebase)
-6. [Video Reuniones](Reunion-sprint-3)
-7. [APK de la aplicacion](apk_sprint_3)
-8. [Micro optimizaciones](micro-optimizaciones-3)
-9. [Consumo de memoria - Manejo ANRs](consumo-memoria-3)
-10. [Perfilamiento de la app](perfilamiento-app-3)
-11. [Accesibilidad](accesibilidad)
+1. [Planeación - Tablero](Planeacion_2)
+2. [Burndown Chart - Sprint 2](Burndown_Chart_Sprint_2)
+3. [Reflexión de la estimación iteración 2 ](reflexion-estimacion2)
+4. [Retrospectiva Sprint 2](Retrospectiva-sprint-2)
+5. [Diseño de arquitectura](arquitectura_sprint3)
+6. [Estrategia de pruebas](Estrategia_pruebas_sprint_3)\
+    6.1. [Perfilamiento de la app](perfilamiento_app_sprint_3)\
+    6.2. [Pruebas de reconocimiento - Monkey](Pruebas_Monkey)\
+    6.3. [Pruebas de reconocimiento - Firebase](Pruebas_Firebase)
+7. [Video Reuniones](Reunion-sprint-3)
+8. [APK de la aplicacion](apk_sprint_3)
+9. [Micro optimizaciones](micro-optimizaciones-3)
+10. [Consumo de memoria - Manejo ANRs](consumo-memoria-3)
+11. [Perfilamiento de la app](perfilamiento-app-3)
+12. [Accesibilidad](accesibilidad)
