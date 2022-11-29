@@ -34,7 +34,7 @@
 13. [Corutinas aplicadas](corutinas)
 
 #### Sprint 3 
-1. [Planeación - Tablero](Planeacion_2)
+1. [Planeación - Tablero](Planeacion_3)
 2. [Burndown Chart - Sprint 2](Burndown_Chart_Sprint_2)
 3. [Reflexión de la estimación iteración 2 ](reflexion-estimacion2)
 4. [Retrospectiva Sprint 2](Retrospectiva-sprint-2)
