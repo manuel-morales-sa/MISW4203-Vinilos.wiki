@@ -1,3 +1,3 @@
-[link descarga APK](https://uniandes.sharepoint.com/:u:/s/EquipodeestudioMISO/EWtGXL2MfgxHuJSISGbzjrABiA-cC62_LiKqnWupto7RDw?e=KESd3C)
+[link descarga APK](https://uniandes.sharepoint.com/:u:/s/EquipodeestudioMISO/EQL-hMAs2CpEq-FzIcONzpABh9hjmo9bi3NbCyFild0Uaw?e=SpKRHR)
 
-![apk](https://user-images.githubusercontent.com/98921573/201488497-8bee4719-6ab4-4d18-b659-2c39b9c5952f.jpeg)
+![unnamed](https://user-images.githubusercontent.com/98921573/204445407-b3d3a769-74b2-498f-9ca3-263909a1ef91.png)
