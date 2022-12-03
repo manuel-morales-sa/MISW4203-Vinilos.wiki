@@ -40,12 +40,13 @@
 4. [Retrospectiva Sprint 2](Retrospectiva-sprint-2)
 5. [Diseño de arquitectura](arquitectura_sprint3)
 6. [Estrategia de pruebas](Estrategia_pruebas_sprint_3)\
-    6.1. [Perfilamiento de la app](perfilamiento_app_sprint_3)\
+    6.1. [Perfilamiento de la app](perfilamiento-app-3)\
     6.2. [Pruebas de reconocimiento - Monkey](Pruebas_Monkey)\
     6.3. [Pruebas de reconocimiento - Firebase](Pruebas_Firebase)
+    6.4. [Pruebas automáticas](Pruebas_automaticas3)
+    
 7. [Video Reuniones](Reunion-sprint-3)
 8. [APK de la aplicacion](apk_sprint_3)
 9. [Micro optimizaciones](micro-optimizaciones-3)
 10. [Consumo de memoria - Manejo ANRs](consumo-memoria-3)
-11. [Perfilamiento de la app](perfilamiento-app-3)
-12. [Accesibilidad](accesibilidad)
+11. [Accesibilidad](accesibilidad)
