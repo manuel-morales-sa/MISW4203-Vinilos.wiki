@@ -43,7 +43,7 @@
     6.1. [Perfilamiento de la app](perfilamiento-app-3)\
     6.2. [Pruebas de reconocimiento - Monkey](Pruebas_Monkey)\
     6.3. [Pruebas de reconocimiento - Firebase](Pruebas_Firebase)
-    6.4. [Pruebas automáticas](Pruebas_automaticas3)
+
     
 7. [Video Reuniones](Reunion-sprint-3)
 8. [APK de la aplicacion](apk_sprint_3)
